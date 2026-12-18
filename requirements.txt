@@ -1,0 +1,19 @@
+# shared library (vendored in ./agentkit)
+langgraph>=0.4
+langchain-core>=0.3
+langchain-openai>=0.3
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+pyjwt>=2.8
+rank-bm25>=0.2.2
+httpx>=0.27
+pyyaml>=6
+pytest>=8
+sqlalchemy>=2.0
+pypdf>=4.0
+python-multipart>=0.0.9
+# optional: redis>=5 | langgraph-checkpoint-postgres psycopg[binary] | opentelemetry-sdk opentelemetry-exporter-otlp | sentence-transformers | scikit-learn joblib xgboost shap | pytesseract pdf2image pillow | streamlit>=1.35
+
+# this project
+# agentkit (installed separately from libs/agentkit) covers everything this project needs.

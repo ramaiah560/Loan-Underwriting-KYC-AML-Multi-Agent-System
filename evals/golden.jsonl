@@ -1,0 +1,200 @@
+{"id": "APP-1001", "expected": "approve", "must_contain": []}
+{"id": "APP-1002", "expected": "reject", "must_contain": ["dti_exceeded", "low_bureau_score", "recent_default"]}
+{"id": "APP-1003", "expected": "refer", "must_contain": ["structuring", "high_risk_jurisdiction"]}
+{"id": "APP-1004", "expected": "refer", "must_contain": ["name_mismatch", "id_expired"]}
+{"id": "GOLD-0005", "expected": "reject", "must_contain": ["low_bureau_score"]}
+{"id": "GOLD-0006", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0007", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0008", "expected": "refer", "must_contain": ["missing_address"]}
+{"id": "GOLD-0009", "expected": "reject", "must_contain": ["low_bureau_score"]}
+{"id": "GOLD-0010", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0011", "expected": "reject", "must_contain": ["dti_exceeded", "low_bureau_score"]}
+{"id": "GOLD-0012", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0013", "expected": "reject", "must_contain": ["recent_default"]}
+{"id": "GOLD-0014", "expected": "reject", "must_contain": ["low_bureau_score"]}
+{"id": "GOLD-0015", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0016", "expected": "refer", "must_contain": ["structuring", "high_risk_jurisdiction", "rapid_movement"]}
+{"id": "GOLD-0017", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0018", "expected": "refer", "must_contain": ["structuring", "high_risk_jurisdiction"]}
+{"id": "GOLD-0019", "expected": "refer", "must_contain": ["high_risk_jurisdiction", "rapid_movement"]}
+{"id": "GOLD-0020", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0021", "expected": "refer", "must_contain": ["invalid_pan"]}
+{"id": "GOLD-0022", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0023", "expected": "refer", "must_contain": ["id_expired"]}
+{"id": "GOLD-0024", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0025", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0026", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0027", "expected": "reject", "must_contain": ["dti_exceeded"]}
+{"id": "GOLD-0028", "expected": "reject", "must_contain": ["dti_exceeded"]}
+{"id": "GOLD-0029", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0030", "expected": "reject", "must_contain": ["low_bureau_score"]}
+{"id": "GOLD-0031", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0032", "expected": "reject", "must_contain": ["low_bureau_score"]}
+{"id": "GOLD-0033", "expected": "reject", "must_contain": ["recent_default"]}
+{"id": "GOLD-0034", "expected": "reject", "must_contain": ["recent_default"]}
+{"id": "GOLD-0035", "expected": "refer", "must_contain": ["missing_address"]}
+{"id": "GOLD-0036", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0037", "expected": "reject", "must_contain": ["low_bureau_score", "recent_default"]}
+{"id": "GOLD-0038", "expected": "refer", "must_contain": ["high_risk_jurisdiction", "rapid_movement"]}
+{"id": "GOLD-0039", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0040", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0041", "expected": "refer", "must_contain": ["structuring", "high_risk_jurisdiction", "rapid_movement"]}
+{"id": "GOLD-0042", "expected": "refer", "must_contain": ["invalid_pan"]}
+{"id": "GOLD-0043", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0044", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0045", "expected": "reject", "must_contain": ["recent_default"]}
+{"id": "GOLD-0046", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0047", "expected": "reject", "must_contain": ["dti_exceeded", "low_bureau_score"]}
+{"id": "GOLD-0048", "expected": "reject", "must_contain": ["recent_default"]}
+{"id": "GOLD-0049", "expected": "refer", "must_contain": ["structuring", "high_risk_jurisdiction"]}
+{"id": "GOLD-0050", "expected": "reject", "must_contain": ["dti_exceeded", "low_bureau_score"]}
+{"id": "GOLD-0051", "expected": "refer", "must_contain": ["name_mismatch"]}
+{"id": "GOLD-0052", "expected": "reject", "must_contain": ["dti_exceeded"]}
+{"id": "GOLD-0053", "expected": "refer", "must_contain": ["name_mismatch"]}
+{"id": "GOLD-0054", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0055", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0056", "expected": "refer", "must_contain": ["structuring", "high_risk_jurisdiction"]}
+{"id": "GOLD-0057", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0058", "expected": "refer", "must_contain": ["name_mismatch"]}
+{"id": "GOLD-0059", "expected": "reject", "must_contain": ["low_bureau_score"]}
+{"id": "GOLD-0060", "expected": "reject", "must_contain": ["low_bureau_score", "recent_default"]}
+{"id": "GOLD-0061", "expected": "refer", "must_contain": ["high_risk_jurisdiction", "rapid_movement"]}
+{"id": "GOLD-0062", "expected": "refer", "must_contain": ["id_expired"]}
+{"id": "GOLD-0063", "expected": "refer", "must_contain": ["name_mismatch"]}
+{"id": "GOLD-0064", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0065", "expected": "reject", "must_contain": ["low_bureau_score", "recent_default"]}
+{"id": "GOLD-0066", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0067", "expected": "refer", "must_contain": ["id_expired"]}
+{"id": "GOLD-0068", "expected": "reject", "must_contain": ["dti_exceeded", "low_bureau_score"]}
+{"id": "GOLD-0069", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0070", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0071", "expected": "refer", "must_contain": ["high_risk_jurisdiction", "rapid_movement"]}
+{"id": "GOLD-0072", "expected": "refer", "must_contain": ["invalid_pan"]}
+{"id": "GOLD-0073", "expected": "reject", "must_contain": ["dti_exceeded", "low_bureau_score"]}
+{"id": "GOLD-0074", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0075", "expected": "refer", "must_contain": ["structuring", "high_risk_jurisdiction", "rapid_movement"]}
+{"id": "GOLD-0076", "expected": "reject", "must_contain": ["dti_exceeded"]}
+{"id": "GOLD-0077", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0078", "expected": "reject", "must_contain": ["dti_exceeded", "low_bureau_score"]}
+{"id": "GOLD-0079", "expected": "reject", "must_contain": ["dti_exceeded"]}
+{"id": "GOLD-0080", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0081", "expected": "refer", "must_contain": ["name_mismatch"]}
+{"id": "GOLD-0082", "expected": "reject", "must_contain": ["dti_exceeded"]}
+{"id": "GOLD-0083", "expected": "refer", "must_contain": ["structuring", "high_risk_jurisdiction"]}
+{"id": "GOLD-0084", "expected": "reject", "must_contain": ["low_bureau_score"]}
+{"id": "GOLD-0085", "expected": "reject", "must_contain": ["dti_exceeded"]}
+{"id": "GOLD-0086", "expected": "refer", "must_contain": ["structuring", "high_risk_jurisdiction"]}
+{"id": "GOLD-0087", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0088", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0089", "expected": "refer", "must_contain": ["missing_address"]}
+{"id": "GOLD-0090", "expected": "reject", "must_contain": ["low_bureau_score"]}
+{"id": "GOLD-0091", "expected": "refer", "must_contain": ["structuring", "high_risk_jurisdiction", "rapid_movement"]}
+{"id": "GOLD-0092", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0093", "expected": "reject", "must_contain": ["dti_exceeded", "low_bureau_score"]}
+{"id": "GOLD-0094", "expected": "refer", "must_contain": ["high_risk_jurisdiction", "rapid_movement"]}
+{"id": "GOLD-0095", "expected": "refer", "must_contain": ["id_expired"]}
+{"id": "GOLD-0096", "expected": "reject", "must_contain": ["dti_exceeded"]}
+{"id": "GOLD-0097", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0098", "expected": "refer", "must_contain": ["structuring", "high_risk_jurisdiction", "rapid_movement"]}
+{"id": "GOLD-0099", "expected": "refer", "must_contain": ["invalid_pan"]}
+{"id": "GOLD-0100", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0101", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0102", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0103", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0104", "expected": "refer", "must_contain": ["high_risk_jurisdiction", "rapid_movement"]}
+{"id": "GOLD-0105", "expected": "reject", "must_contain": ["dti_exceeded", "low_bureau_score"]}
+{"id": "GOLD-0106", "expected": "reject", "must_contain": ["recent_default"]}
+{"id": "GOLD-0107", "expected": "refer", "must_contain": ["name_mismatch"]}
+{"id": "GOLD-0108", "expected": "reject", "must_contain": ["dti_exceeded"]}
+{"id": "GOLD-0109", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0110", "expected": "refer", "must_contain": ["missing_address"]}
+{"id": "GOLD-0111", "expected": "refer", "must_contain": ["high_risk_jurisdiction", "rapid_movement"]}
+{"id": "GOLD-0112", "expected": "refer", "must_contain": ["invalid_pan"]}
+{"id": "GOLD-0113", "expected": "reject", "must_contain": ["dti_exceeded", "low_bureau_score"]}
+{"id": "GOLD-0114", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0115", "expected": "refer", "must_contain": ["invalid_pan"]}
+{"id": "GOLD-0116", "expected": "refer", "must_contain": ["missing_address"]}
+{"id": "GOLD-0117", "expected": "refer", "must_contain": ["invalid_pan"]}
+{"id": "GOLD-0118", "expected": "refer", "must_contain": ["structuring", "high_risk_jurisdiction"]}
+{"id": "GOLD-0119", "expected": "reject", "must_contain": ["dti_exceeded"]}
+{"id": "GOLD-0120", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0121", "expected": "reject", "must_contain": ["low_bureau_score"]}
+{"id": "GOLD-0122", "expected": "reject", "must_contain": ["low_bureau_score"]}
+{"id": "GOLD-0123", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0124", "expected": "reject", "must_contain": ["recent_default"]}
+{"id": "GOLD-0125", "expected": "refer", "must_contain": ["id_expired"]}
+{"id": "GOLD-0126", "expected": "reject", "must_contain": ["dti_exceeded", "low_bureau_score"]}
+{"id": "GOLD-0127", "expected": "reject", "must_contain": ["low_bureau_score"]}
+{"id": "GOLD-0128", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0129", "expected": "reject", "must_contain": ["low_bureau_score"]}
+{"id": "GOLD-0130", "expected": "refer", "must_contain": ["name_mismatch"]}
+{"id": "GOLD-0131", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0132", "expected": "reject", "must_contain": ["low_bureau_score", "recent_default"]}
+{"id": "GOLD-0133", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0134", "expected": "reject", "must_contain": ["low_bureau_score"]}
+{"id": "GOLD-0135", "expected": "reject", "must_contain": ["dti_exceeded"]}
+{"id": "GOLD-0136", "expected": "refer", "must_contain": ["name_mismatch"]}
+{"id": "GOLD-0137", "expected": "refer", "must_contain": ["structuring", "high_risk_jurisdiction", "rapid_movement"]}
+{"id": "GOLD-0138", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0139", "expected": "refer", "must_contain": ["high_risk_jurisdiction", "rapid_movement"]}
+{"id": "GOLD-0140", "expected": "refer", "must_contain": ["name_mismatch"]}
+{"id": "GOLD-0141", "expected": "reject", "must_contain": ["recent_default"]}
+{"id": "GOLD-0142", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0143", "expected": "refer", "must_contain": ["id_expired"]}
+{"id": "GOLD-0144", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0145", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0146", "expected": "reject", "must_contain": ["dti_exceeded"]}
+{"id": "GOLD-0147", "expected": "reject", "must_contain": ["dti_exceeded", "low_bureau_score"]}
+{"id": "GOLD-0148", "expected": "refer", "must_contain": ["id_expired"]}
+{"id": "GOLD-0149", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0150", "expected": "reject", "must_contain": ["dti_exceeded"]}
+{"id": "GOLD-0151", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0152", "expected": "refer", "must_contain": ["id_expired"]}
+{"id": "GOLD-0153", "expected": "reject", "must_contain": ["low_bureau_score"]}
+{"id": "GOLD-0154", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0155", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0156", "expected": "reject", "must_contain": ["dti_exceeded"]}
+{"id": "GOLD-0157", "expected": "reject", "must_contain": ["dti_exceeded", "low_bureau_score"]}
+{"id": "GOLD-0158", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0159", "expected": "reject", "must_contain": ["low_bureau_score"]}
+{"id": "GOLD-0160", "expected": "refer", "must_contain": ["structuring", "high_risk_jurisdiction"]}
+{"id": "GOLD-0161", "expected": "refer", "must_contain": ["structuring", "high_risk_jurisdiction", "rapid_movement"]}
+{"id": "GOLD-0162", "expected": "reject", "must_contain": ["recent_default"]}
+{"id": "GOLD-0163", "expected": "refer", "must_contain": ["structuring", "high_risk_jurisdiction", "rapid_movement"]}
+{"id": "GOLD-0164", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0165", "expected": "refer", "must_contain": ["high_risk_jurisdiction", "rapid_movement"]}
+{"id": "GOLD-0166", "expected": "reject", "must_contain": ["dti_exceeded", "low_bureau_score"]}
+{"id": "GOLD-0167", "expected": "refer", "must_contain": ["structuring", "high_risk_jurisdiction"]}
+{"id": "GOLD-0168", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0169", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0170", "expected": "reject", "must_contain": ["dti_exceeded", "low_bureau_score"]}
+{"id": "GOLD-0171", "expected": "refer", "must_contain": ["invalid_pan"]}
+{"id": "GOLD-0172", "expected": "reject", "must_contain": ["low_bureau_score", "recent_default"]}
+{"id": "GOLD-0173", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0174", "expected": "reject", "must_contain": ["dti_exceeded", "low_bureau_score"]}
+{"id": "GOLD-0175", "expected": "refer", "must_contain": ["structuring", "high_risk_jurisdiction"]}
+{"id": "GOLD-0176", "expected": "refer", "must_contain": ["structuring", "high_risk_jurisdiction", "rapid_movement"]}
+{"id": "GOLD-0177", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0178", "expected": "refer", "must_contain": ["missing_address"]}
+{"id": "GOLD-0179", "expected": "refer", "must_contain": ["structuring", "high_risk_jurisdiction", "rapid_movement"]}
+{"id": "GOLD-0180", "expected": "refer", "must_contain": ["invalid_pan"]}
+{"id": "GOLD-0181", "expected": "refer", "must_contain": ["id_expired"]}
+{"id": "GOLD-0182", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0183", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0184", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0185", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0186", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0187", "expected": "reject", "must_contain": ["dti_exceeded"]}
+{"id": "GOLD-0188", "expected": "refer", "must_contain": ["missing_address"]}
+{"id": "GOLD-0189", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0190", "expected": "refer", "must_contain": ["missing_address"]}
+{"id": "GOLD-0191", "expected": "refer", "must_contain": ["structuring", "high_risk_jurisdiction"]}
+{"id": "GOLD-0192", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0193", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0194", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0195", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0196", "expected": "reject", "must_contain": ["recent_default"]}
+{"id": "GOLD-0197", "expected": "refer", "must_contain": ["high_risk_jurisdiction", "rapid_movement"]}
+{"id": "GOLD-0198", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0199", "expected": "approve", "must_contain": []}
+{"id": "GOLD-0200", "expected": "refer", "must_contain": ["missing_address"]}

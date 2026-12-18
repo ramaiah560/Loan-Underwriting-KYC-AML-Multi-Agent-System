@@ -1,0 +1,27 @@
+services:
+  api:
+    build: .
+    ports: ["8001:8000"]
+    env_file: [{ path: .env, required: false }]
+    environment:
+      BUREAU_URL: http://bureau:8000
+      REDIS_URL: redis://redis:6379/0
+      CHECKPOINT_DB_URL: postgresql://agent:agent@postgres:5432/agent
+      IDEMPOTENCY_DB: /tmp/idempotency.db
+    depends_on: [bureau, redis, postgres]
+  bureau:            # separate A2A service
+    build: .
+    command: uvicorn credit_bureau.app:app --host 0.0.0.0 --port 8000
+    ports: ["8100:8000"]
+    env_file: [{ path: .env, required: false }]
+  a2a:               # this agent as an A2A server (for the agent hub)
+    build: .
+    command: uvicorn loan_agent.a2a_server:app --host 0.0.0.0 --port 8000
+    ports: ["9001:8000"]
+    env_file: [{ path: .env, required: false }]
+    environment: { BUREAU_URL: http://bureau:8000, PUBLIC_URL: http://localhost:9001 }
+  redis:
+    image: redis:7-alpine
+  postgres:
+    image: postgres:16-alpine
+    environment: { POSTGRES_USER: agent, POSTGRES_PASSWORD: agent, POSTGRES_DB: agent }
